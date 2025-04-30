@@ -1,0 +1,457 @@
+2025-04-29 14:57:47,081 [INFO] src.agent: Parsing Talend XML: input\sample_talend.xml
+2025-04-29 14:57:47,112 [INFO] src.agent: Calling LLM endpoint…
+2025-04-29 15:04:58,461 [INFO] src.agent: Parsing Talend XML: input\sample_talend.xml
+2025-04-29 15:04:58,479 [INFO] src.agent: Calling LLM endpoint…
+2025-04-29 15:05:45,380 [INFO] src.agent: Parsing Talend XML: input\sample_talend.xml
+2025-04-29 15:05:45,395 [INFO] src.agent: Calling LLM endpoint…
+2025-04-29 15:08:40,827 [INFO] src.agent: Parsing Talend XML: input\sample_talend.xml
+2025-04-29 15:08:40,827 [INFO] src.agent: Calling LLM endpoint…
+2025-04-29 15:11:12,249 [INFO] src.agent: Parsing Talend XML: input\sample_talend.xml
+2025-04-29 15:11:12,249 [INFO] src.agent: Calling LLM endpoint…
+2025-04-29 15:26:34,113 [INFO] src.agent: Using endpoint: https://eyq-incubator.europe.fabric.ey.com/eyq/eu/api/openai/deployments/gpt-4-turbo/chat/completions
+2025-04-29 15:26:34,114 [INFO] src.agent: Parsing Talend XML: input\sample_talend.xml
+2025-04-29 15:26:34,138 [INFO] src.agent: Calling LLM endpoint…
+2025-04-29 15:30:37,146 [INFO] src.agent: Using endpoint: https://eyq-incubator.europe.fabric.ey.com/eyq/eu/api/openai/deployments/gpt-4-turbo/chat/completions
+2025-04-29 15:30:37,147 [INFO] src.agent: API key loaded successfully
+2025-04-29 15:30:37,148 [INFO] src.agent: Parsing Talend XML: input\sample_talend.xml
+2025-04-29 15:30:37,151 [INFO] src.agent: Calling LLM endpoint…
+2025-04-29 15:30:39,628 [ERROR] src.agent: LLM output not valid JSON
+2025-04-29 15:33:46,578 [INFO] src.agent: Using endpoint: https://eyq-incubator.europe.fabric.ey.com/eyq/eu/api/openai/deployments/gpt-4-turbo/chat/completions
+2025-04-29 15:33:46,578 [INFO] src.agent: API key loaded successfully
+2025-04-29 15:33:46,579 [INFO] src.agent: Parsing Talend XML: input\sample_talend.xml
+2025-04-29 15:33:46,593 [INFO] src.agent: Calling LLM endpoint…
+2025-04-29 15:36:00,607 [INFO] src.agent: Using endpoint: https://eyq-incubator.europe.fabric.ey.com/eyq/eu/api/openai/deployments/gpt-4-turbo/chat/completions
+2025-04-29 15:36:00,607 [INFO] src.agent: API key loaded successfully
+2025-04-29 15:36:00,608 [INFO] src.agent: Parsing Talend XML: input\sample_talend.xml
+2025-04-29 15:36:00,611 [INFO] src.agent: Calling LLM endpoint…
+2025-04-29 15:36:03,086 [INFO] src.agent: All files written.
+2025-04-29 15:41:05,646 [INFO] src.agent: Using endpoint: https://eyq-incubator.europe.fabric.ey.com/eyq/eu/api/openai/deployments/gpt-4-turbo/chat/completions
+2025-04-29 15:41:05,647 [INFO] src.agent: API key loaded successfully
+2025-04-29 15:41:05,647 [INFO] src.agent: Parsing Talend XML: input\sample_talend.xml
+2025-04-29 15:41:05,655 [INFO] src.agent: Calling LLM endpoint…
+2025-04-29 15:41:07,657 [INFO] src.agent: All files written.
+2025-04-29 15:45:21,714 [INFO] src.agent: Using endpoint: https://eyq-incubator.europe.fabric.ey.com/eyq/eu/api/openai/deployments/gpt-4-turbo/chat/completions
+2025-04-29 15:45:21,715 [INFO] src.agent: API key loaded successfully
+2025-04-29 15:45:21,715 [INFO] src.agent: Parsing Talend XML: input\sample_talend.xml
+2025-04-29 15:45:21,722 [INFO] src.agent: Calling LLM endpoint…
+2025-04-29 15:45:29,947 [INFO] src.agent: All files written.
+2025-04-29 15:50:06,938 [INFO] src.agent: Using endpoint: https://eyq-incubator.europe.fabric.ey.com/eyq/eu/api/openai/deployments/gpt-4-turbo/chat/completions
+2025-04-29 15:50:06,939 [INFO] src.agent: API key loaded successfully
+2025-04-29 15:50:06,939 [INFO] src.agent: Parsing Talend XML: input\sample_talend.xml
+2025-04-29 15:50:06,967 [INFO] src.agent: Calling LLM endpoint…
+2025-04-29 15:50:17,509 [INFO] src.agent: All files written.
+2025-04-29 16:11:08,067 [INFO] src.agent: Using endpoint: https://eyq-incubator.europe.fabric.ey.com/eyq/eu/api/openai/deployments/gpt-4-turbo/chat/completions
+2025-04-29 16:11:08,067 [INFO] src.agent: API key loaded successfully
+2025-04-29 16:11:08,067 [INFO] src.agent: Parsing Talend XML: input\sample_talend.xml
+2025-04-29 16:11:08,083 [INFO] src.agent: Calling LLM endpoint…
+2025-04-29 16:11:19,298 [INFO] src.agent: All files written.
+2025-04-29 16:55:57,555 [INFO] src.agent: Using endpoint: https://eyq-incubator.europe.fabric.ey.com/eyq/eu/api/openai/deployments/gpt-4-turbo/chat/completions
+2025-04-29 16:55:57,556 [INFO] src.agent: API key loaded successfully
+2025-04-29 16:55:57,556 [INFO] src.agent: Parsing Talend XML: input\sample_talend.xml
+2025-04-29 16:55:57,576 [INFO] src.agent: Calling LLM endpoint…
+2025-04-29 16:56:07,854 [INFO] src.agent: All files written.
+2025-04-29 16:58:08,360 [INFO] src.agent: Using endpoint: https://eyq-incubator.europe.fabric.ey.com/eyq/eu/api/openai/deployments/gpt-4-turbo/chat/completions
+2025-04-29 16:58:08,360 [INFO] src.agent: API key loaded successfully
+2025-04-29 16:58:08,360 [INFO] src.agent: Parsing Talend XML: input\subjob_CostCentre_SOAR_2.7.item
+2025-04-29 16:58:08,452 [INFO] src.agent: Calling LLM endpoint…
+2025-04-29 17:26:30,029 [INFO] src.agent: Using endpoint: https://eyq-incubator.europe.fabric.ey.com/eyq/eu/api/openai/deployments/gpt-4-turbo/chat/completions
+2025-04-29 17:26:30,029 [INFO] src.agent: API key loaded successfully
+2025-04-29 17:26:30,029 [INFO] src.agent: Parsing Talend XML: input\subjob_CostCentre_SOAR_2.7.item
+2025-04-29 17:26:30,142 [INFO] src.agent: Calling LLM endpoint…
+2025-04-29 17:31:07,387 [INFO] src.agent: Using endpoint: https://eyq-incubator.europe.fabric.ey.com/eyq/eu/api/openai/deployments/gpt-4-turbo/chat/completions
+2025-04-29 17:31:07,387 [INFO] src.agent: API key loaded successfully
+2025-04-29 17:31:07,387 [INFO] src.agent: Parsing Talend XML: input\subjob_CostCentre_SOAR_2.7.item
+2025-04-29 17:31:07,462 [INFO] src.agent: Calling LLM endpoint…
+2025-04-29 17:35:16,597 [INFO] src.agent: Using endpoint: https://eyq-incubator.europe.fabric.ey.com/eyq/eu/api/openai/deployments/gpt-4-turbo/chat/completions
+2025-04-29 17:35:16,597 [INFO] src.agent: API key loaded successfully
+2025-04-29 17:35:16,597 [INFO] src.agent: Parsing Talend XML: input\subjob_CostCentre_SOAR_2.7.item
+2025-04-29 17:35:16,685 [INFO] src.agent: Calling LLM endpoint…
+2025-04-29 17:53:12,564 [INFO] src.agent: Using endpoint: https://eyq-incubator.europe.fabric.ey.com/eyq/eu/api/openai/deployments/gpt-4-turbo/chat/completions
+2025-04-29 17:53:12,580 [INFO] src.agent: Parsing Talend XML: input\subjob_CostCentre_SOAR_2.7.item
+2025-04-29 17:53:12,661 [INFO] src.agent: Saved parsed JSON for job 'talend_job' to output\dbt_project1\talend_job\parsed.json
+2025-04-29 17:53:12,661 [INFO] src.agent: Calling LLM for job 'talend_job', chunk 1/2 (53 components)
+2025-04-29 17:53:29,555 [INFO] src.agent: Calling LLM for job 'talend_job', chunk 2/2 (53 components)
+2025-04-29 17:53:54,180 [INFO] src.agent: ✅ Wrote 9 files to output\dbt_project1\talend_job
+2025-04-29 18:25:11,137 [INFO] src.agent: Using endpoint: https://eyq-incubator.europe.fabric.ey.com/eyq/eu/api/openai/deployments/gpt-4-turbo/chat/completions
+2025-04-29 18:25:11,137 [INFO] src.agent: Parsing Talend XML: input\subjob_CostCentre_ProfitCentre_AE_SOAR_1.9.item
+2025-04-29 18:25:11,196 [INFO] src.agent: Saved parsed JSON for job 'talend_job' to output\dbt_project\talend_job\parsed.json
+2025-04-29 18:25:11,196 [INFO] src.agent: Calling LLM for job 'talend_job', chunk 1/2 (38 components)
+2025-04-29 18:25:26,835 [INFO] src.agent: Calling LLM for job 'talend_job', chunk 2/2 (38 components)
+2025-04-29 18:25:42,998 [INFO] src.agent: ✅ Wrote 13 files to output\dbt_project\talend_job
+2025-04-29 18:29:48,528 [INFO] src.agent: Using endpoint: https://eyq-incubator.europe.fabric.ey.com/eyq/eu/api/openai/deployments/gpt-4-turbo/chat/completions
+2025-04-29 18:29:48,528 [INFO] src.agent: Parsing Talend XML: input\subjob_CostCentre_ProfitCentre_AE_SOAR_1.9.item
+2025-04-29 18:29:48,572 [INFO] src.agent: Saved parsed JSON for job 'talend_job' to output\dbt_project1\talend_job\parsed.json
+2025-04-29 18:29:48,572 [INFO] src.agent: Calling LLM for job 'talend_job', chunk 1/2 (38 components)
+2025-04-29 18:29:54,386 [ERROR] src.agent: Failed to parse chunk as JSON:
+2025-04-29 18:29:54,386 [ERROR] src.agent: {% set cdr_sap_source_system_code = var('cdr_sap_source_system_code') %}
+{% set cdr_cost_centre_ae_table_name = var('cdr_cost_centre_ae_table_name') %}
+{% set cdr_cost_centre_group_table_name = var('cdr_cost_centre_group_table_name') %}
+{% set cdr_cost_centre_table_name = var('cdr_cost_centre_table_name') %}
+{% set cdr_setleaf_table_name = var('cdr_setleaf_table_name') %}
+{% set cdr_centre_table_name = var('cdr_centre_table_name') %}
+
+
+-- CREATING<> 
+
+
+ 
+
+2025-04-29 18:29:54,387 [INFO] src.agent: Calling LLM for job 'talend_job', chunk 2/2 (38 components)
+2025-04-29 18:30:05,397 [ERROR] src.agent: Failed to parse chunk as JSON:
+2025-04-29 18:30:05,397 [ERROR] src.agent: with cost_centre_input as (
+    -- Extract cost centre data from the source table.
+    select 
+        cost_centre_code,
+        sap_source_system_code,
+        controlling_area_code
+    from {{ source('source_schema', 'cost_centre') }}
+    where etl_is_deleted_flg = 1
+      and sap_source_system_code = {{ var('sap_source_system_code') }}
+),
+
+cost_centre_ae as (
+    -- Extract existing cost centre AE data.
+    select 
+        cost_centre_code,
+        sap_source_system_code,
+        cost_centre_group_code,
+        cost_centre_hierarchy_code,
+        controlling_area_code
+    from {{ source('source_schema', 'cost_centre_ae') }}
+    where sap_source_system_code = {{ var('sap_source_system_code') }}
+),
+
+logical_delete_cost_centre_ae as (
+    -- Mark cost centre data with logical deletion.
+    select 
+        cc.cost_centre_code,
+        ccae.cost_centre_group_code,
+        ccae.cost_centre_hierarchy_code,
+        cc.controlling_area_code,
+        cc.sap_source_system_code,
+        1 as etl_is_deleted_flg, -- Mark as deleted
+        current_timestamp as etl_last_updated_date
+    from cost_centre_input cc
+    left join cost_centre_ae ccae
+    on cc.cost_centre_code = ccae.cost_centre_code 
+       and cc.sap_source_system_code = ccae.sap_source_system_code
+),
+
+profit_centre_input as (
+    -- Extract profit centre data from the source table.
+    select 
+        profit_centre_code,
+        sap_source_system_code,
+        controlling_area_code
+    from {{ source('source_schema', 'profit_centre') }}
+    where etl_is_deleted_flg = 1
+      and sap_source_system_code = {{ var('sap_source_system_code') }}
+),
+
+profit_centre_ae as (
+    -- Extract existing profit centre AE data.
+    select 
+        profit_centre_code,
+        sap_source_system_code,
+        profit_centre_group_code,
+        profit_centre_hierarchy_code,
+        controlling_area_code
+    from {{ source('source_schema', 'profit_centre_ae') }}
+    where sap_source_system_code = {{ var('sap_source_system_code') }}
+),
+
+logical_delete_profit_centre_ae as (
+    -- Mark profit centre data with logical deletion.
+    select 
+        pc.profit_centre_code,
+        pcae.profit_centre_group_code,
+        pcae.profit_centre_hierarchy_code,
+        pc.controlling_area_code,
+        pc.sap_source_system_code,
+        1 as etl_is_deleted_flg, -- Mark as deleted
+        current_timestamp as etl_last_updated_date
+    from profit_centre_input pc
+    left join profit_centre_ae pcae
+    on pc.profit_centre_code = pcae.profit_centre_code 
+       and pc.sap_source_system_code = pcae.sap_source_system_code
+)
+
+-- Final select to merge cost centre and profit centre logical deletions.
+select * 
+from logical_delete_cost_centre_ae
+
+union all
+
+select * 
+from logical_delete_profit_centre_ae
+
+2025-04-29 18:30:05,397 [WARNING] src.agent: No files generated for job 'talend_job'
+2025-04-29 19:29:41,341 [INFO] src.agent: Using endpoint: https://eyq-incubator.europe.fabric.ey.com/eyq/eu/api/openai/deployments/gpt-4-turbo/chat/completions
+2025-04-29 19:29:41,341 [INFO] src.agent: Parsing Talend XML: input\subjob_CostCentre_ProfitCentre_AE_SOAR_1.9.item
+2025-04-29 19:29:41,404 [INFO] src.agent: Saved parsed JSON for job 'talend_job' to output\dbt_project2\talend_job\parsed.json
+2025-04-29 19:29:41,405 [INFO] src.agent: Calling LLM for job 'talend_job', chunk 1/2 (38 components)
+2025-04-29 19:29:51,768 [ERROR] src.agent: Failed to parse chunk as JSON:
+2025-04-29 19:29:51,768 [ERROR] src.agent: -- Setleaf table transformation
+with setleaf_data as (
+    select 
+        mandt_client,
+        subclass_organizational_unit,
+        valfrom_from_value,
+        valto_to_value,
+        setname_set_name
+    from {{ source('db', 'setleaf') }}
+    where etl_is_deleted_flg = 0 
+      and setclass_set_class = '{{ context.cdr_cost_centre_data_filter_value }}'
+),
+
+-- Transform SETLEAF data (Cost Centre data)
+cost_centre_data as (
+    select 
+        setleaf_data.valfrom_from_value as cost_centre_code,
+        setleaf_data.subclass_organizational_unit as controlling_area_code,
+        setleaf_data.setname_set_name as cost_centre_group_code,
+        '{{ context.cdr_sap_source_system_code }}' as sap_source_system_code,
+        '{{ context.cdr_data_source_code }}' as etl_data_source_code
+    from setleaf_data
+),
+
+-- CSKS data
+csks_data as (
+    select 
+        mandt_client,
+        kokrs_controlling_area as controlling_area_code,
+        kostl_cost_center as cost_centre_code 
+    from {{ source('db', 'csks') }}
+),
+
+-- Join CSKS and Cost Centre data
+cost_centre_joined as (
+    select 
+        csks_data.cost_centre_code,
+        csks_data.controlling_area_code,
+        cost_centre_data.cost_centre_group_code,
+        '{{ context.cdr_sap_source_system_code }}' as sap_source_system_code,
+        '{{ context.cdr_data_source_code }}' as etl_data_source_code
+    from csks_data
+    inner join cost_centre_data
+        on csks_data.mandt_client = cost_centre_data.cost_centre_code
+),
+
+-- Remove duplicate rows
+unique_cost_centre as (
+    select distinct * 
+    from cost_centre_joined
+),
+
+-- Final output with additional columns for hashing and metadata
+final_cost_centre as (
+    select 
+        unique_cost_centre.*,
+        md5(
+            unique_cost_centre.cost_centre_code || '|' || 
+            unique_cost_centre.cost_centre_group_code || '|' || 
+            unique_cost_centre.controlling_area_code
+        ) as etl_md5_checksum,
+        0 as etl_is_deleted_flg,
+        0 as etl_is_skeleton_flg,
+        current_date as etl_last_updated_date
+    from unique_cost_centre
+)
+
+-- Final SELECT for dbt
+select * 
+from final_cost_centre
+
+2025-04-29 19:29:51,769 [INFO] src.agent: Calling LLM for job 'talend_job', chunk 2/2 (38 components)
+2025-04-29 19:29:59,179 [ERROR] src.agent: Failed to parse chunk as JSON:
+2025-04-29 19:29:59,179 [ERROR] src.agent: -- CTE: Fetch existing cost centre data
+with cost_centres as (
+    select
+        cost_centre_code,
+        sap_source_system_code,
+        controlling_area_code
+    from {{ ref('context.cdr_cost_centre_table_name') }}
+    where etl_is_deleted_flg = 1
+      and sap_source_system_code = {{ ref('context.cdr_sap_source_system_code') }}
+),
+    
+-- CTE: Fetch existing cost centre AE data
+cost_centres_ae as (
+    select
+        cost_centre_code,
+        sap_source_system_code,
+        cost_centre_group_code,
+        cost_centre_hierarchy_code,
+        controlling_area_code
+    from {{ ref('context.cdr_cost_centre_ae_table_name') }}
+    where sap_source_system_code = {{ ref('context.cdr_sap_source_system_code') }}
+),
+    
+-- CTE: Perform logical deletion on cost centres
+deleted_cost_centres_ae as (
+    select
+        cc.cost_centre_code,
+        ccae.cost_centre_group_code,
+        ccae.cost_centre_hierarchy_code,
+        cc.controlling_area_code,
+        cc.sap_source_system_code,
+        1 as etl_is_deleted_flg,
+        current_timestamp as etl_last_updated_date
+    from cost_centres cc
+    left join cost_centres_ae ccae
+        on cc.cost_centre_code = ccae.cost_centre_code
+        and cc.sap_source_system_code = ccae.sap_source_system_code
+        and cc.controlling_area_code = ccae.controlling_area_code
+)
+
+-- Final select
+select *
+from deleted_cost_centres_ae;
+
+2025-04-29 19:29:59,180 [WARNING] src.agent: No files generated for job 'talend_job'
+2025-04-29 21:14:32,943 [INFO] src.agent: Using endpoint: https://eyq-incubator.europe.fabric.ey.com/eyq/eu/api/openai/deployments/gpt-4-turbo/chat/completions
+2025-04-29 21:14:32,943 [INFO] src.agent: Parsing Talend XML: input\subjob_CostCentre_ProfitCentre_AE_SOAR_1.9.item
+2025-04-29 21:14:32,980 [INFO] src.agent: Saved parsed JSON for job 'talend_job' to output\dbt_project3\talend_job\parsed.json
+2025-04-29 21:14:32,981 [INFO] src.agent: Calling LLM for job 'talend_job', chunk 1/2 (38 components)
+2025-04-29 21:14:39,231 [ERROR] src.agent: Failed to parse chunk as JSON:
+2025-04-29 21:14:39,231 [ERROR] src.agent: with
+setleaf_data as (
+    select
+        mandt_client,
+        subclass_organizational_unit as controlling_area_code,
+        valfrom_from_value as cost_centre_code,
+        valto_to_value,
+        setname_set_name as cost_centre_group_code
+    from {{ ref('raw_setleaf') }}
+    where etl_is_deleted_flg = 0
+      and setclass_set_class = '{{ context.cdr_cost_centre_data_filter_value }}'
+),
+csg_data as (
+    select
+        cost_centre_group_code,
+        controlling_area_code,
+        "{{ context.sap_source_system_code }}" as sap_source_system_code,
+)
+select * from cost_center_data
+
+2025-04-29 21:14:39,231 [INFO] src.agent: Calling LLM for job 'talend_job', chunk 2/2 (38 components)
+2025-04-29 21:14:50,532 [ERROR] src.agent: Failed to parse chunk as JSON:
+2025-04-29 21:14:50,532 [ERROR] src.agent: with cost_centre_logical_delete as (
+    select
+        cost_centre.cost_centre_code,
+        existing_cost_centre_ae.cost_centre_group_code,
+        existing_cost_centre_ae.cost_centre_hierarchy_code,
+        cost_centre.controlling_area_code,
+        cost_centre.sap_source_system_code,
+        1 as etl_is_deleted_flg,
+        current_timestamp() as etl_last_updated_date
+    from {{ ref('cdr_cost_centre_raw') }} as cost_centre
+    left join {{ ref('cdr_cost_centre_ae_raw') }} as existing_cost_centre_ae
+        on cost_centre.cost_centre_code = existing_cost_centre_ae.cost_centre_code
+        and cost_centre.sap_source_system_code = existing_cost_centre_ae.sap_source_system_code
+        and cost_centre.controlling_area_code = existing_cost_centre_ae.controlling_area_code  
+    where cost_centre.etl_is_deleted_flg = 1 and cost_centre.sap_source_system_code = '{{ context.cdrSapSourceSystemCode }}'
+),
+profit_centre_logical_delete as (
+    select
+        profit_centre_data.profit_centre_code,
+        existing_profit_centre_ae.profit_centre_group_code,
+        existing_profit_centre_ae.profit_centre_hierarchy_code,
+        profit_centre_data.controlling_area_code,
+        profit_centre_data.sap_source_system_code,
+        1 as etl_is_deleted_flg,
+        current_timestamp() as etl_last_updated_date
+    from {{ ref('cdr_profit_centre_raw') }} as profit_centre_data
+    left join {{ ref('cdr_profit_centre_ae_raw') }} as existing_profit_centre_ae
+        on profit_centre_data.profit_centre_code = existing_profit_centre_ae.profit_centre_code
+        and profit_centre_data.sap_source_system_code = existing_profit_centre_ae.sap_source_system_code
+        and profit_centre_data.controlling_area_code = existing_profit_centre_ae.controlling_area_code  
+    where profit_centre_data.etl_is_deleted_flg = 1 and profit_centre_data.sap_source_system_code = '{{ context.cdrSapSourceSystemCode }}'
+),
+setleaf_logical_delete as (
+    select
+        setleaf_delete.cost_centre_code,
+        setleaf_delete.cost_centre_group_code,
+        setleaf_delete.cost_centre_hierarchy_code,
+        setleaf_delete.controlling_area_code,
+        setleaf_delete.sap_source_system_code,
+        1 as etl_is_deleted_flg,
+        current_timestamp() as etl_last_updated_date
+    from {{ ref('cdr_setleaf_raw') }} as setleaf_delete
+    where etl_is_deleted_flg = 1
+        and setclass_set_class = '{{ context.cdrCostCentreDataFilterValue }}'
+)
+select * from cost_centre_logical_delete
+
+union all
+
+select * from profit_centre_logical_delete
+
+union all
+
+select * from `setLeaf`
+
+
+2025-04-29 21:14:50,533 [WARNING] src.agent: No files generated for job 'talend_job'
+2025-04-29 21:15:34,428 [INFO] src.agent: Using endpoint: https://eyq-incubator.europe.fabric.ey.com/eyq/eu/api/openai/deployments/gpt-4-turbo/chat/completions
+2025-04-29 21:15:34,428 [INFO] src.agent: Parsing Talend XML: input\subjob_CostCentre_ProfitCentre_AE_SOAR_1.9.item
+2025-04-29 21:15:34,464 [INFO] src.agent: Saved parsed JSON for job 'talend_job' to output\dbt_project4\talend_job\parsed.json
+2025-04-29 21:15:34,464 [INFO] src.agent: Calling LLM for job 'talend_job', chunk 1/2 (38 components)
+2025-04-29 21:15:56,161 [INFO] src.agent: Calling LLM for job 'talend_job', chunk 2/2 (38 components)
+2025-04-29 21:16:09,759 [ERROR] src.agent: Failed to parse chunk as JSON:
+2025-04-29 21:16:09,759 [ERROR] src.agent: {
+  "dbt_project.yml": "name: my_talend_project\ndescription: Generated dbt project from Talend Job JSON.\nversion: 1.0.0\nprofile: default\nconfig-version: 2\n\ndata-paths: [\"data\"]\nanalysis-paths: [\"analysis\"]\nmodels-paths: [\"models\"]\nmacro-paths: [\"macros\"]\nseed-paths: [\"seeds\"]\ntarget-path: \"target\"\nairflow-mode: false\nsend-anonymous-usage-stats: false\n\nmodels:\n  my_talend_project:\n    staging:\n      +schema: staging\n    marts:\n      +schema: marts\n",
+  "packages.yml": "packages:\n  - package: dbt-labs/dbt_utils\n    version: 0.8.6\n  - package: fishtown-analytics/dbt_expectations\n    version: 0.4.0\n",
+  "models/staging/stg_schema_compliance_check.sql": "-- Schema Compliance Check for Profit Centre\nWITH profit_centre AS (\n  SELECT\n    \"PROFIT_CENTRE_CODE\",\n    \"PROFIT_CENTRE_GROUP_CODE\",\n    \"PROFIT_CENTRE_HIERARCHY_CODE\",\n    \"CONTROLLING_AREA_CODE\",\n    \"SAP_SOURCE_SYSTEM_CODE\",\n    CAST(\"ETL_IS_DELETED_FLG\" AS INTEGER) AS \"ETL_IS_DELETED_FLG\",\n    CAST(\"ETL_IS_SKELETON_FLG\" AS INTEGER) AS \"ETL_IS_SKELETON_FLG\",\n    \"ETL_DATA_SOURCE_CODE\",\n    \"ETL_MD5_CHECKSUM\",\n    CAST(\"ETL_LAST_UPDATED_DATE\" AS DATETIME) AS \"ETL_LAST_UPDATED_DATE\"\n  FROM source_table\n  WHERE \"ETL_IS_DELETED_FLG\" = 0\n)\nSELECT * FROM profit_centre;",
+  "models/staging/stg_mysql_input_cost_centre.sql": "-- MySQL Input for Cost Centre Data\nSELECT \n  \"COST_CENTRE_CODE\",\n  \"SAP_SOURCE_SYSTEM_CODE\",\n  \"CONTROLLING_AREA_CODE\"\nFROM source_table\nWHERE \"ETL_IS_DELETED_FLG\" = 1;\n",
+  "models/staging/stg_mysql_input_profit_centre.sql": "-- MySQL Input for Profit Centre Data\nSELECT \n  \"PROFIT_CENTRE_CODE\",\n  \"SAP_SOURCE_SYSTEM_CODE\",\n  \"CONTROLLING_AREA_CODE\"\nFROM source_table\nWHERE \"ETL_IS_DELETED_FLG\" = 1;\n",
+  "models/marts/mart_logical_delete_profit_centre.sql": "-- Logical Delete Transformation for Profit Centre\nWITH logical_delete AS (\n  SELECT\n    ProfitCentreData.PROFIT_CENTRE_CODE,\n    ExistingProfitCentreAE.PROFIT_CENTRE_GROUP_CODE,\n    ExistingProfitCentreAE.PROFIT_CENTRE_HIERARCHY_CODE,\n    ProfitCentreData.CONTROLLING_AREA_CODE,\n    ProfitCentreData.SAP_SOURCE_SYSTEM_CODE,\n    1 AS ETL_IS_DELETED_FLG,\n    CURRENT_TIMESTAMP AS ETL_LAST_UPDATED_DATE\n  FROM ProfitCentreData\n)\nSELECT * FROM logical_delete;\n",
+  "models/marts/mart_logical_delete_cost_centre.sql": "-- Logical Delete Transformation for Cost Centre\nWITH logical_delete_cost_centre AS (\n  SELECT\n    CostCentreCode AS COST_CENTRE_CODE,\n    ExistingCostCentreAEData.COST_CENTRE_GROUP_CODE,\n    ExistingCostCentreAEData.COST_CENTRE_HIERARCHY_CODE,\n    ControllingAreaCode AS CONTROLLING_AREA_CODE,\n    SapSourceCode AS SAP_SOURCE_SYSTEM_CODE,\n    1 AS ETL_IS_DELETED_FLG,\n    CURRENT_TIMESTAMP AS ETL_LAST_UPDATED_DATE\n  FROM SourceCostCentre\n)\nSELECT * FROM logical_delete_cost_centre;",
+  "models/marts/mart_insert_update_profit_centre.sql": "-- Transformation for Insert or Update into Profit Centre Target Table\nWITH profit_centre_transform AS (\n  SELECT DISTINCT\n       p_code.PROFIT_CENTRE_CODE,\n       pg_code.PROFIT_CENTRE_GROUP_CODE,\n       ..., existing joins transformed-mappings logic",
+ "Schema-section=! any generic dp-cleanup linked-yml wiringalable-modules folder.units > ADD-row"}}}Query....validated; cleanup
+2025-04-29 21:16:09,768 [INFO] src.agent: ✅ Wrote 8 files to output\dbt_project4\talend_job
+2025-04-29 21:20:02,746 [INFO] src.agent: Using endpoint: https://eyq-incubator.europe.fabric.ey.com/eyq/eu/api/openai/deployments/gpt-4-turbo/chat/completions
+2025-04-29 21:20:02,746 [INFO] src.agent: Parsing Talend XML: input\subjob_CostCentre_ProfitCentre_AE_SOAR_1.9.item
+2025-04-29 21:20:02,793 [INFO] src.agent: Saved parsed JSON for job 'talend_job' to output\dbt_project5\talend_job\parsed.json
+2025-04-29 21:20:02,793 [INFO] src.agent: Calling LLM for job 'talend_job', chunk 1/2 (38 components)
+2025-04-29 21:20:11,183 [ERROR] src.agent: Failed to parse chunk as JSON:
+2025-04-29 21:20:11,183 [ERROR] src.agent: ```json
+{
+  "dbt_project.yml": "name: my_talend_job\nversion: 1.0\ndescription: 'DBT Project for Talend Job Conversion'\nconfig-version: 2\nrequire-dbt-version: \">=1.0.0\"\nprofile: my_talend_profile\nsource-paths: ['models']\ndata-paths: ['data']\ntarget-path: \"target\"\nmodel-paths: ['models']\nseed-paths: ['seeds']\n",
+  "packages.yml": "packages:\n  - package: dbt-labs/dbt_utils\n    version: 0.8.0\n",
+  "models/staging/stg_setleaf.sql": "with setleaf_data as (\n    select\n        mandt_client,\n        subclass_organizational_unit,\n        valfrom_from_value as cost_centre_code,\n        valto_to_value,\n        setname_set_name as cost_centre_group_code,\n        '{{ cdr_sap_source_system_code }}' as sap_source_system_code,\n        '{{ cdr_data_source_code }}' as etl_data_source_code\n    from\n        {{ source('raw', '{{ cdr_setleaf_table_name }}') }}\n    where\n        etl_is_deleted_flg = 0\n        and setclass_set_class = '{{ cdr_cost_centre_data_filter_value }}'\n),\n-- TODO: Add join logic if required\ndeduped_setleaf_data as (\n    select distinct * \n    from setleaf_data\n)\nselect *\nfrom deduped_setleaf_data;",
+  "models/marts/finance/transform_cost_centre.sql": "with base_centre as (\n    select\n       \n(cost aliases) comments are costly extends but can touching duplicaton  basics
+2025-04-29 21:20:11,183 [INFO] src.agent: Calling LLM for job 'talend_job', chunk 2/2 (38 components)
+2025-04-29 21:20:29,057 [INFO] src.agent: ✅ Wrote 7 files to output\dbt_project5\talend_job
+2025-04-29 21:22:23,412 [INFO] src.agent: Using endpoint: https://eyq-incubator.europe.fabric.ey.com/eyq/eu/api/openai/deployments/gpt-4-turbo/chat/completions
+2025-04-29 21:22:23,412 [INFO] src.agent: Parsing Talend XML: input\sample_talend.xml
+2025-04-29 21:22:23,441 [INFO] src.agent: Saved parsed JSON for job 'talend_job' to output\dbt_project6\talend_job\parsed.json
+2025-04-29 21:22:23,441 [INFO] src.agent: Calling LLM for job 'talend_job', chunk 1/2 (3 components)
+2025-04-29 21:22:26,932 [ERROR] src.agent: Failed to parse chunk as JSON:
+2025-04-29 21:22:26,933 [ERROR] src.agent: ```json
+{
+  "models/staging/stg_demo_file.sql": "-- File-based staging model\nwith source_data as (\n    select\n        cast(nullif(trim(id), '') as string) as id,\n        cast(nullif(trim(name), '') as string) as name,\n        cast(nullif(trim(dept), '') as string) as dept,\n        cast(nullif(trim(sal), '') as integer) as sal,\n        cast(nullif(trim(age), '') as string) as age\n    from {{ source('input', 'demo_file') }}\n)\n\n, unique_rows as (\n    select distinct *\n    from source_data\n    -- Ensure you remove duplicates based on table logic (needs further clarification if keys are defined)\n)\n\n, transformed_data as (\n    select\n        id,\n        name,\n        dept,\n        sal,\n         as formatter response"}z
+2025-04-29 21:22:26,933 [INFO] src.agent: Calling LLM for job 'talend_job', chunk 2/2 (3 components)
+2025-04-29 21:22:35,883 [INFO] src.agent: ✅ Wrote 6 files to output\dbt_project6\talend_job
+2025-04-29 21:23:52,888 [INFO] src.agent: Using endpoint: https://eyq-incubator.europe.fabric.ey.com/eyq/eu/api/openai/deployments/gpt-4-turbo/chat/completions
+2025-04-29 21:23:52,888 [INFO] src.agent: Parsing Talend XML: input\sample_talend.xml
+2025-04-29 21:23:52,905 [INFO] src.agent: Saved parsed JSON for job 'talend_job' to output\dbt_project7\talend_job\parsed.json
+2025-04-29 21:23:52,906 [INFO] src.agent: Calling LLM for job 'talend_job', chunk 1/2 (3 components)
+2025-04-29 21:24:01,043 [INFO] src.agent: Calling LLM for job 'talend_job', chunk 2/2 (3 components)
+2025-04-29 21:24:11,920 [INFO] src.agent: ✅ Wrote 9 files to output\dbt_project7\talend_job
+2025-04-29 21:27:59,590 [INFO] src.agent: Using endpoint: https://eyq-incubator.europe.fabric.ey.com/eyq/eu/api/openai/deployments/gpt-4-turbo/chat/completions
+2025-04-29 21:27:59,590 [INFO] src.agent: Parsing Talend XML: input\sample_talend.xml
+2025-04-29 21:27:59,606 [INFO] src.agent: Saved parsed JSON for job 'talend_job' to output\dbt_project8\talend_job\parsed.json
+2025-04-29 21:27:59,606 [INFO] src.agent: Calling LLM for job 'talend_job', chunk 1/6 (7 components)
+2025-04-29 21:28:06,281 [INFO] src.agent: Calling LLM for job 'talend_job', chunk 2/6 (7 components)
+2025-04-29 21:28:12,700 [INFO] src.agent: Calling LLM for job 'talend_job', chunk 3/6 (7 components)
+2025-04-29 21:28:21,229 [INFO] src.agent: Calling LLM for job 'talend_job', chunk 4/6 (7 components)
+2025-04-29 21:28:28,071 [INFO] src.agent: Calling LLM for job 'talend_job', chunk 5/6 (7 components)
+2025-04-29 21:28:36,549 [INFO] src.agent: Calling LLM for job 'talend_job', chunk 6/6 (7 components)
+2025-04-29 21:28:45,492 [INFO] src.agent: ✅ Wrote 13 files to output\dbt_project8\talend_job
+2025-04-29 21:29:38,259 [INFO] src.agent: Using endpoint: https://eyq-incubator.europe.fabric.ey.com/eyq/eu/api/openai/deployments/gpt-4-turbo/chat/completions
+2025-04-29 21:29:38,259 [INFO] src.agent: Parsing Talend XML: input\sample_talend.xml
+2025-04-29 21:29:38,274 [INFO] src.agent: Saved parsed JSON for job 'talend_job' to output\dbt_project9\talend_job\parsed.json
+2025-04-29 21:29:38,274 [INFO] src.agent: Calling LLM for job 'talend_job', chunk 1/2 (3 components)
+2025-04-29 21:29:45,995 [INFO] src.agent: Calling LLM for job 'talend_job', chunk 2/2 (3 components)
+2025-04-29 21:29:54,825 [INFO] src.agent: ✅ Wrote 9 files to output\dbt_project9\talend_job
