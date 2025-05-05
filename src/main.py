@@ -23,6 +23,7 @@ def main(
 ):
     endpoint = os.getenv("EYQ_INCUBATOR_ENDPOINT")
     api_key  = os.getenv("EYQ_INCUBATOR_KEY")
+    api_version  = os.getenv("EYQ_API_VERSION")
     if not endpoint or not api_key:
         typer.secho("Set EYQ_INCUBATOR_ENDPOINT and EYQ_INCUBATOR_KEY in .env", fg=typer.colors.RED)
         raise typer.Exit(1)
@@ -30,7 +31,7 @@ def main(
     out = get_next_output_dir(base_output)
     typer.secho(f"Generating into: {out}", fg=typer.colors.BLUE)
 
-    Agent(endpoint, api_key).process(input_xml, out)
+    Agent(endpoint, api_key, api_version).process(input_xml, out)
     typer.secho(f"Done: {out}", fg=typer.colors.GREEN)
 
 if __name__ == "__main__":
