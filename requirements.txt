@@ -4,3 +4,5 @@ python-dotenv
 typer
 rich
 jinja2
+pyyaml
+streamlit

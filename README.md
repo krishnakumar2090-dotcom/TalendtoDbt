@@ -17,6 +17,10 @@ python3 -m venv venv
 source venv/bin/activate
 pip install -r requirements.txt
 
+# Running with Stramlite Application
+ python -m streamlit run src\streamlite_app.py
+# Running with CLI command
+ python -m src.main --input-xml '.\input\testing.item' --base-output output\dbt_project
 # edit .env → set EYQ_INCUBATOR_ENDPOINT
 main.py :
 - Load environment variables from .env (so we don’t hardcode secrets).
