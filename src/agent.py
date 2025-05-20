@@ -3,10 +3,10 @@ import json
 import requests
 import logging
 
-from .utils.logger          import get_logger
-from .parsers.talend_parser import parse_talend_xml
-from .exporters.dbt_exporter import write_dbt_project
-from .prompts.templates     import DBT_PROMPT
+from utils.logger          import get_logger
+from parsers.talend_parser import parse_talend_xml
+from exporters.dbt_exporter import write_dbt_project
+from prompts.templates     import DBT_PROMPT
 
 # configure root logger
 logging.basicConfig(
