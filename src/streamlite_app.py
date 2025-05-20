@@ -15,7 +15,7 @@ from agent import Agent
 load_dotenv()
 
 # Streamlit app title
-st.title("AI Enabled Talend->DBT Migration Accelerator")
+st.title("Talend->DBT Migration Accelerator")
 
 # Sidebar inputs
 st.sidebar.header("Configuration")
