@@ -15,7 +15,7 @@ from agent import Agent
 load_dotenv()
 
 # Streamlit app title
-st.title("Talend to DBT Converter")
+st.title("AI Enabled Talend->DBT Migration Accelerator")
 
 # Sidebar inputs
 st.sidebar.header("Configuration")
@@ -26,11 +26,11 @@ api_version = st.sidebar.text_input("API Version", os.getenv("EYQ_API_VERSION", 
 # File uploader for .zip file
 uploaded_file = st.file_uploader("Upload Talend .zip File", type=["zip"])
 
-# Output directory input
-output_dir = st.text_input("Output Directory", "output/dbt_project")
-
 # Input for number of components to group
 chunk_size = st.number_input("Number of Components to Group", min_value=1, value=10, step=1)
+
+# Output directory input
+output_dir = st.text_input("Output Directory", "output/dbt_project")
 
 # Process button
 if st.button("Process"):
