@@ -20,17 +20,21 @@ DEFAULT_JOB_NAME = "job"
 
 
 class Agent:
-    def __init__(self, endpoint: str, api_key: str, api_version: str):
+    def __init__(self, endpoint: str, api_key: str, api_version: str,chunk_size: int = 10):
         self.endpoint = endpoint.rstrip("/")
         self.api_key  = api_key
         self.api_version = api_version
-
+        self.chunk_size = chunk_size
         if not self.api_key:
             log.error("EYQ_INCUBATOR_KEY missing in environment")
             raise RuntimeError("Set EYQ_INCUBATOR_KEY in your .env")
 
         log.info(f"Using endpoint: {self.endpoint}")
-
+    
+    def chunk_equal_parts(self, data, chunk_size):
+        """Split data into chunks of a fixed size."""
+        chunks = [data[i:i + chunk_size] for i in range(0, len(data), chunk_size)]
+        return chunks
     def process(self, xml_path: str, output_dir: str):
         # 1) Parse the Talend XML
         log.info(f"Parsing Talend XML: {xml_path}")
@@ -58,7 +62,7 @@ class Agent:
             else:
                 mid = (len(components) + 1) // 2
                 component_chunks = [components[:mid], components[mid:]]
-
+            component_chunks=self.chunk_equal_parts(components, self.chunk_size)
             combined_files = {}
             # 3) Process each chunk separately
             for idx, chunk in enumerate(component_chunks, start=1):

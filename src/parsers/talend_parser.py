@@ -1,5 +1,7 @@
 # src/parsers/talend_parser.py
-
+import yaml
+import json
+import os
 import xml.etree.ElementTree as ET
 
 def parse_talend_xml(xml_path: str) -> dict:
@@ -97,5 +99,12 @@ def parse_talend_xml(xml_path: str) -> dict:
             "connectorName": conn.get("connectorName") or conn.get("label"),
             "label":         conn.get("label")
         })
-
+    save_metadata_yml(job)
     return {"jobs": [job]}
+
+def save_metadata_yml(metadata, output_path="talend_metadata.json"):
+    with open(output_path, "w") as f:
+        json.dump(metadata, f, sort_keys=False)
+    with open("talend_metadata.yml", "w") as f:
+        yaml.dump(metadata, f, sort_keys=False)
+    print(f"✅ Metadata saved to {output_path}")
