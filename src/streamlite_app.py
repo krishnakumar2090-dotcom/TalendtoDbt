@@ -1,9 +1,15 @@
 import os
+import sys
 import zipfile
 import shutil
 import streamlit as st
 from dotenv import load_dotenv
-from src.agent import Agent
+# from src.agent import Agent
+
+# Fix Python path for Streamlit Cloud
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
+
+from agent import Agent
 
 # Load environment variables
 load_dotenv()
