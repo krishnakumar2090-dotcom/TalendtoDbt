@@ -15,7 +15,7 @@ logging.basicConfig(
 )
 log = get_logger(__name__)
 
-CHUNK_SIZE_THRESHOLD = 80
+CHUNK_SIZE_THRESHOLD = 10
 DEFAULT_JOB_NAME = "job"
 
 
